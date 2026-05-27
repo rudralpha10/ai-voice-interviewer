@@ -1,0 +1,197 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#020617;
+  font-family:Arial, Helvetica, sans-serif;
+  color:white;
+  overflow-x:hidden;
+}
+
+.app{
+  min-height:100vh;
+  padding:30px;
+  background:
+  radial-gradient(circle at center,
+  rgba(0,174,255,0.15),
+  transparent 35%);
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:100%;
+  max-width:1400px;
+
+  margin:auto;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:18px 35px;
+
+  border-radius:25px;
+
+  background:rgba(255,255,255,0.03);
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(12px);
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  font-size:38px;
+  font-weight:bold;
+}
+
+.logo span{
+  color:#38bdf8;
+}
+
+.nav-links{
+  display:flex;
+  gap:50px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#dbeafe;
+  font-size:20px;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+.nav-icons{
+  display:flex;
+  gap:15px;
+}
+
+.nav-icons button{
+  width:55px;
+  height:55px;
+
+  border:none;
+  border-radius:18px;
+
+  background:rgba(255,255,255,0.05);
+
+  color:white;
+  font-size:20px;
+
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+  position:relative;
+
+  text-align:center;
+
+  margin-top:90px;
+}
+
+.blur-circle{
+  position:absolute;
+
+  width:500px;
+  height:500px;
+
+  background:#00bfff;
+
+  filter:blur(220px);
+
+  opacity:0.18;
+
+  top:50%;
+  left:50%;
+
+  transform:translate(-50%,-50%);
+
+  z-index:-1;
+}
+
+.hero h1{
+  font-size:120px;
+  line-height:1.05;
+
+  font-weight:800;
+}
+
+.hero h1 span{
+  background:linear-gradient(
+  to right,
+  #00d4ff,
+  #2563eb
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  margin-top:40px;
+
+  color:#94a3b8;
+
+  font-size:28px;
+
+  line-height:1.7;
+}
+
+.hero-buttons{
+  margin-top:50px;
+
+  display:flex;
+  justify-content:center;
+  gap:30px;
+}
+
+.primary-btn{
+  padding:22px 45px;
+
+  border:none;
+  border-radius:18px;
+
+  background:linear-gradient(
+  to right,
+  #2563eb,
+  #6366f1
+  );
+
+  color:white;
+
+  font-size:22px;
+  font-weight:bold;
+
+  cursor:pointer;
+
+  box-shadow:0 0 25px rgba(37,99,235,0.5);
+}
+
+.secondary-btn{
+  padding:22px 45px;
+
+  border-radius:18px;
+
+  border:1px solid rgba(255,255,255,0.12);
+
+  background:rgba(255,255,255,0.03);
+
+  color:white;
+
+  font-size:22px;
+
+  cursor:pointer;
+}
